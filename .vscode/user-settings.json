@@ -1,4 +1,6 @@
 {
+    "editor.accessibilitySupport": "off",
+    "editor.inlineSuggest.enabled": false,
     "settingsSync.ignoredSettings": [
         "cmake.cmakePath"
     ],
@@ -443,7 +445,6 @@
         "**/.forgejo/workflows/*.yml",
         "**/.forgejo/workflows/*.yaml"
     ],
-    "jdk.telemetry.enabled": true,
     "powershell.integratedConsole.suppressTerminalStoppedNotification": true,
     "maven.settingsFile": "~/.m2/settings.xml",
     "java.configuration.maven.globalSettings": "~/.m2/settings.xml"
