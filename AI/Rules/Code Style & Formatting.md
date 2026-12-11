@@ -113,5 +113,8 @@ public Task<byte[]> RenderToPNG(Camera camera, bool maskMode) {
 ## Code Spacing
 When multiple lines of code are operating as a unit together to achieve a chunk of work, it is helpful to keep those lines of code together without newlines in between them. When the code begins a separate or new train of thought, an empty line in between helps to separate what is going on, without too many empty lines taking up screen space. For abstracted code that is just calling high-level methods, that is easier for a human to understand without extra space, so it's helpful to keep those calls close-together. In the depths of a complex algorithm spanning dozens to hundreds of lines of code, some occasional empty lines may help to separate parts of the algorithm.
 
+## Code Indentation
+Indentation is preferred as 4 space characters per-indent, regardless of language. However, in existing files, matching what is currently used takes first priority above that.
+
 ## Commit Messages
 When writing commit messages that contain verbs, please use past tense to portray that fact that work **was** performed or completed. For example, a message like "Updated to Unity 6000.6.11" is good. However, if it's just a summary without a verb, that is okay too, such as a commit message saying "Copilot feedback".
